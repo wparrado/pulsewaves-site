@@ -661,3 +661,10 @@ a {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* hero play badge */
+.play-link{display:inline-block;transition:transform .2s ease}
+.play-link:hover{transform:translateY(-2px)}
+.hero-play img{border-radius:.6rem;filter:drop-shadow(0 12px 34px rgba(94,234,212,.22))}
+.cta-row{align-items:center}
