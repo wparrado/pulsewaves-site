@@ -36,7 +36,7 @@ export default {
     eyebrow: "Cómo funciona",
     title: "Conectá un wearable. La música sigue tu pulso.",
     lead:
-      "Vinculá tu reloj o pulsera — Health Connect, Samsung Health, Huawei Health o cualquier pulsómetro Bluetooth — y PulseWaves se encarga del resto.",
+      "Vinculá un dispositivo que comparta frecuencia cardíaca por Health Connect en Android — la mayoría de relojes Wear OS, Fitbit y fuentes de Google Fit — o conectá un pulsómetro Bluetooth directamente, y PulseWaves se encarga del resto.",
     cards: [
       { icon: "🫀", title: "Adaptativa por diseño", desc: "El tempo, la textura y la armonía cambian en tiempo real con tu ritmo cardíaco." },
       { icon: "🎧", title: "Binaural, generada en vivo", desc: "Cada nota se sintetiza en tu dispositivo en el momento — no es una grabación en loop." },
@@ -111,11 +111,15 @@ export default {
     items: [
       {
         q: "¿Necesito un smartwatch o pulsómetro?",
-        a: "Sí — PulseWaves está construida sobre la lectura de tu frecuencia cardíaca en vivo. Conectala vía Health Connect, Samsung Health, Huawei Health, o cualquier pulsómetro o banda Bluetooth.",
+        a: "Sí — PulseWaves está construida sobre la lectura de tu frecuencia cardíaca en vivo. Conectala vía Health Connect en Android (la mayoría de relojes Wear OS, Fitbit y fuentes de Google Fit), o vinculá un pulsómetro o banda Bluetooth directamente.",
       },
       {
         q: "¿Qué wearables y apps de salud son compatibles?",
-        a: "Todo lo que pueda compartir frecuencia cardíaca a través de Health Connect en Android (que cubre la mayoría de relojes Wear OS, Fitbit y fuentes de Google Fit), además de Samsung Health, Huawei Health y bandas Bluetooth genéricas.",
+        a: "Todo lo que pueda compartir frecuencia cardíaca a través de Health Connect en Android —la mayoría de relojes Wear OS, Fitbit y fuentes de Google Fit— funciona en cualquier plan. Premium+ además te permite vincular un pulsómetro Bluetooth directamente. La integración nativa con Samsung Health y Huawei Health está en nuestra hoja de ruta, todavía no disponible.",
+      },
+      {
+        q: "¿PulseWaves funciona sin conexión a internet?",
+        a: "Sí — el motor de música en vivo corre completamente en tu dispositivo, así que las sesiones funcionan sin conexión a internet. Solo necesitás conectividad para los anuncios del plan Gratis y para gestionar tu suscripción.",
       },
       {
         q: "¿Mis datos de frecuencia cardíaca son privados?",

@@ -12,10 +12,12 @@ function hreflangLinks(currentPath) {
   return links.join("\n");
 }
 
-function langSwitcherOptions(current) {
+function langSwitcherOptions(current, currentPath) {
+  const prefix = currentPath ? "../" : "";
   return LANG_ORDER
     .map((code) => {
-      const href = urlFor(code === "en" ? "" : `${code}/`);
+      const target = code === "en" ? "" : `${code}/`;
+      const href = `${prefix}${target}` || "./";
       const selected = code === current ? " selected" : "";
       return `<option value="${href}"${selected}>${LANG_NAMES[code]}</option>`;
     })
@@ -105,7 +107,7 @@ ${jsonLd(data)}
       <a href="#faq">${esc(data.nav.faq)}</a>
       <label class="lang-switch">
         <span class="visually-hidden">${esc(data.langSwitcherLabel)}</span>
-        <select id="lang-switch" aria-label="${esc(data.langSwitcherLabel)}">${langSwitcherOptions(data.lang)}</select>
+        <select id="lang-switch" aria-label="${esc(data.langSwitcherLabel)}">${langSwitcherOptions(data.lang, data.path)}</select>
       </label>
     </nav>
   </div>

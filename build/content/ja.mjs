@@ -36,7 +36,7 @@ export default {
     eyebrow: "仕組み",
     title: "ウェアラブルを接続。音楽があなたの脈拍に従います。",
     lead:
-      "時計やバンド — Health Connect、Samsung Health、Huawei Health、または任意の Bluetooth 心拍計 — を接続すれば、あとは PulseWaves にお任せください。",
+      "Android の Health Connect（ほとんどの Wear OS ウォッチ、Fitbit、Google Fit のデータソース）で心拍数を共有できる機器を接続するか、Bluetooth 心拍計を直接接続すれば、あとは PulseWaves にお任せください。",
     cards: [
       { icon: "🫀", title: "設計からアダプティブ", desc: "テンポ、質感、ハーモニーが心拍数の変化に合わせてリアルタイムに変わります。" },
       { icon: "🎧", title: "バイノーラル、ライブ生成", desc: "すべての音はその瞬間にデバイス上で合成されます — 録音ループではありません。" },
@@ -111,11 +111,15 @@ export default {
     items: [
       {
         q: "スマートウォッチや心拍計は必要ですか？",
-        a: "はい — PulseWaves はライブの心拍数入力を前提に作られています。Health Connect、Samsung Health、Huawei Health、または任意の Bluetooth 心拍計・胸ベルトで接続してください。",
+        a: "はい — PulseWaves はライブの心拍数入力を前提に作られています。Android の Health Connect（ほとんどの Wear OS ウォッチ、Fitbit、Google Fit のデータソース）経由で接続するか、Bluetooth 心拍計・胸ベルトを直接接続してください。",
       },
       {
         q: "どのウェアラブルやヘルスアプリに対応していますか？",
-        a: "Android の Health Connect（ほとんどの Wear OS ウォッチ、Fitbit、Google Fit のデータソースをカバー）経由で心拍数を共有できるもの全て、加えて Samsung Health、Huawei Health、一般的な Bluetooth 心拍ベルトに対応しています。",
+        a: "Android の Health Connect（ほとんどの Wear OS ウォッチ、Fitbit、Google Fit のデータソースをカバー）経由で心拍数を共有できるものは、どのプランでも利用できます。Premium+ では Bluetooth 心拍計の直接接続も可能です。Samsung Health・Huawei Health とのネイティブ連携はロードマップにありますが、まだご利用いただけません。",
+      },
+      {
+        q: "PulseWaves はオフラインで使えますか？",
+        a: "はい — ライブ音楽エンジンは完全にデバイス上で動作するため、インターネット接続なしでもセッションを利用できます。無料プランの広告表示とサブスクリプション管理にのみ接続が必要です。",
       },
       {
         q: "心拍数データのプライバシーは守られますか？",

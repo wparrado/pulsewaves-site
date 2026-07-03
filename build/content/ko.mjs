@@ -36,7 +36,7 @@ export default {
     eyebrow: "작동 방식",
     title: "웨어러블을 연결하세요. 음악이 당신의 맥박을 따라갑니다.",
     lead:
-      "시계나 밴드 — Health Connect, Samsung Health, Huawei Health, 또는 모든 Bluetooth 심박계 — 를 연결하면 나머지는 PulseWaves가 처리합니다.",
+      "Android의 Health Connect(대부분의 Wear OS 워치, Fitbit, Google Fit 소스)로 심박수를 공유하는 기기를 연결하거나 Bluetooth 심박계를 직접 연결하면, 나머지는 PulseWaves가 처리합니다.",
     cards: [
       { icon: "🫀", title: "설계부터 적응형", desc: "템포, 질감, 화성이 심박수 변화에 맞춰 실시간으로 바뀝니다." },
       { icon: "🎧", title: "바이노럴, 실시간 생성", desc: "모든 음은 그 순간 기기에서 합성됩니다 — 루프 녹음이 아닙니다." },
@@ -111,11 +111,15 @@ export default {
     items: [
       {
         q: "스마트워치나 심박계가 필요한가요?",
-        a: "네 — PulseWaves는 실시간 심박수 입력을 기반으로 만들어졌습니다. Health Connect, Samsung Health, Huawei Health, 또는 모든 Bluetooth 심박계·밴드로 연결하세요.",
+        a: "네 — PulseWaves는 실시간 심박수 입력을 기반으로 만들어졌습니다. Android의 Health Connect(대부분의 Wear OS 워치, Fitbit, Google Fit 소스)로 연결하거나 Bluetooth 심박계·밴드를 직접 연결하세요.",
       },
       {
         q: "어떤 웨어러블과 건강 앱을 지원하나요?",
-        a: "Android의 Health Connect(대부분의 Wear OS 워치, Fitbit, Google Fit 소스를 포함)를 통해 심박수를 공유할 수 있는 모든 기기, 그리고 Samsung Health, Huawei Health, 일반 Bluetooth 심박 밴드를 지원합니다.",
+        a: "Android의 Health Connect(대부분의 Wear OS 워치, Fitbit, Google Fit 소스를 포함)를 통해 심박수를 공유할 수 있는 모든 기기는 모든 요금제에서 사용할 수 있습니다. Premium+에서는 Bluetooth 심박계 직접 연결도 가능합니다. Samsung Health, Huawei Health와의 네이티브 연동은 로드맵에 있으며 아직 제공되지 않습니다.",
+      },
+      {
+        q: "PulseWaves는 오프라인에서도 작동하나요?",
+        a: "네 — 라이브 음악 엔진은 완전히 기기에서 실행되므로 인터넷 연결 없이도 세션을 이용할 수 있습니다. 무료 플랜의 광고 표시와 구독 관리에만 연결이 필요합니다.",
       },
       {
         q: "제 심박수 데이터는 안전하게 보호되나요?",

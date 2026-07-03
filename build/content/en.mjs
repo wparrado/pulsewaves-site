@@ -40,7 +40,7 @@ export default {
     eyebrow: "How it works",
     title: "Connect a wearable. The music follows your pulse.",
     lead:
-      "Pair your watch or band — Health Connect, Samsung Health, Huawei Health, or any Bluetooth heart-rate monitor — and PulseWaves takes it from there.",
+      "Pair a device that shares heart rate through Android Health Connect — most Wear OS watches, Fitbit and Google Fit sources — or connect a Bluetooth heart-rate monitor directly, and PulseWaves takes it from there.",
     cards: [
       { icon: "🫀", title: "Adaptive by design", desc: "Tempo, texture and harmony shift in real time as your heart rate moves." },
       { icon: "🎧", title: "Binaural, generated live", desc: "Every note is synthesized on your device in the moment — not a looped recording." },
@@ -115,11 +115,15 @@ export default {
     items: [
       {
         q: "Do I need a smartwatch or heart-rate monitor?",
-        a: "Yes — PulseWaves is built around live heart-rate input. Connect it through Health Connect, Samsung Health, Huawei Health, or any Bluetooth heart-rate monitor or chest strap.",
+        a: "Yes — PulseWaves is built around live heart-rate input. Connect through Android Health Connect (most Wear OS watches, Fitbit and Google Fit sources), or pair a Bluetooth heart-rate monitor or chest strap directly.",
       },
       {
         q: "Which wearables and health apps are supported?",
-        a: "Anything that can share heart rate through Android's Health Connect (which covers most Wear OS watches, Fitbit and Google Fit sources), plus Samsung Health, Huawei Health, and generic Bluetooth heart-rate straps.",
+        a: "Anything that shares heart rate through Android's Health Connect — most Wear OS watches, Fitbit and Google Fit sources — works on every plan. Premium+ also lets you pair a Bluetooth heart-rate monitor directly. Native Samsung Health and Huawei Health integrations are on our roadmap, not available yet.",
+      },
+      {
+        q: "Does PulseWaves work offline?",
+        a: "Yes — the live music engine runs fully on-device, so sessions work without an internet connection. You'll only need connectivity for ads on the Free plan and to manage your subscription.",
       },
       {
         q: "Is my heart-rate data private?",
