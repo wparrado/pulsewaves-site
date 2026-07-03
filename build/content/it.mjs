@@ -13,7 +13,7 @@ export default {
     h1a: "La tua musica dovrebbe",
     h1b: "battere con te",
     sub:
-      "PulseWaves legge la tua frequenza cardiaca dal wearable e compone musica binaurale in tempo reale, battito dopo battito. Niente loop preregistrati, niente playlist: ogni sessione è generata dal vivo, plasmata dal tuo battito.",
+      "PulseWaves compone musica binaurale dal vivo, nota dopo nota — niente loop preregistrati, niente playlist. Suona bene fin da subito con un battito base stabile, e si sincronizza con il tuo battito reale non appena colleghi un wearable.",
     ctaPrimary: "Scarica PulseWaves gratis",
     ctaSecondary: "Guarda come funziona",
     points: [
@@ -34,9 +34,9 @@ export default {
   },
   features: {
     eyebrow: "Come funziona",
-    title: "Collega un wearable. La musica segue il tuo battito.",
+    title: "Suona bene da sola. Ancora meglio con un wearable.",
     lead:
-      "Abbina un dispositivo che condivide la frequenza cardiaca tramite Health Connect su Android — la maggior parte degli orologi Wear OS, Fitbit e fonti Google Fit — oppure collega direttamente un cardiofrequenzimetro Bluetooth, e PulseWaves fa il resto.",
+      "Senza wearable non c'è problema — PulseWaves genera una sessione completa dal vivo partendo da un battito base stabile. Abbina un dispositivo che condivide la frequenza cardiaca tramite Health Connect su Android — la maggior parte degli orologi Wear OS, Fitbit e fonti Google Fit — oppure collega direttamente un cardiofrequenzimetro Bluetooth, e passa a seguire il tuo battito reale dal vivo.",
     cards: [
       { icon: "🫀", title: "Adattiva per natura", desc: "Tempo, texture e armonia cambiano in tempo reale con la tua frequenza cardiaca." },
       { icon: "🎧", title: "Binaurale, generata dal vivo", desc: "Ogni nota viene sintetizzata sul tuo dispositivo, nell'istante — non è una registrazione in loop." },
@@ -111,7 +111,7 @@ export default {
     items: [
       {
         q: "Serve uno smartwatch o un cardiofrequenzimetro?",
-        a: "Sì — PulseWaves è costruita sulla lettura dal vivo della tua frequenza cardiaca. Collegala tramite Health Connect su Android (la maggior parte degli orologi Wear OS, Fitbit e fonti Google Fit), oppure abbina direttamente un cardiofrequenzimetro/fascia Bluetooth.",
+        a: "No. PulseWaves riproduce una sessione completa dal vivo da sola, partendo da un battito base a riposo stabile. Collegala tramite Health Connect su Android (la maggior parte degli orologi Wear OS, Fitbit e fonti Google Fit) oppure abbina direttamente un cardiofrequenzimetro Bluetooth, e passa al tuo battito reale dal vivo — l'esperienza migliore, ma mai obbligatoria.",
       },
       {
         q: "Quali wearable e app salute sono compatibili?",
@@ -134,8 +134,8 @@ export default {
         a: "Gratis copre Concentrazione e Relax con 4 strumenti e sessioni da 25 minuti. Pro (1,99 $/mese) rimuove il limite di sessione, aggiunge Sonno e Pisolino, e toglie la pubblicità dal Pomodoro. Premium+ (4,99 $/mese) sblocca tutte le modalità, tutti i 10 strumenti, tutti i 4 visualizzatori e la connessione Bluetooth diretta.",
       },
       {
-        q: "Posso usare PulseWaves senza collegare un wearable?",
-        a: "L'app è progettata attorno a una connessione dal vivo della frequenza cardiaca — è ciò che rende la musica adattiva invece di una playlist fissa. Senza una fonte collegata, le funzioni adattive sono limitate.",
+        q: "Cosa cambia se collego un wearable?",
+        a: "Senza, PulseWaves suona partendo da un battito base stabile — tutte le modalità funzionano comunque. Collegando un wearable, tempo, texture e visualizzatore seguono dal vivo il tuo battito reale — esattamente ciò su cui la modalità AutoBiosonic è pensata per reagire.",
       },
       {
         q: "Posso annullare quando voglio?",

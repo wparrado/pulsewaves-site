@@ -13,7 +13,7 @@ export default {
     h1a: "Your music should",
     h1b: "beat with you",
     sub:
-      "PulseWaves reads your heart rate from your wearable and composes binaural music in real time, beat by beat. No pre-recorded loops, no playlists — every session is generated live, shaped by your own pulse.",
+      "PulseWaves composes binaural music live, note by note — no pre-recorded loops, no playlists. It sounds great right away from a steady baseline pulse, and locks onto your real heartbeat the moment you connect a wearable.",
     ctaPrimary: "Get PulseWaves free",
     ctaSecondary: "See how it works",
     points: [
@@ -38,9 +38,9 @@ export default {
   },
   features: {
     eyebrow: "How it works",
-    title: "Connect a wearable. The music follows your pulse.",
+    title: "Sounds great alone. Even better with a wearable.",
     lead:
-      "Pair a device that shares heart rate through Android Health Connect — most Wear OS watches, Fitbit and Google Fit sources — or connect a Bluetooth heart-rate monitor directly, and PulseWaves takes it from there.",
+      "No wearable, no problem — PulseWaves generates a full live session from a steady baseline pulse. Pair a device that shares heart rate through Android Health Connect — most Wear OS watches, Fitbit and Google Fit sources — or connect a Bluetooth heart-rate monitor directly, and it switches to your real, live heartbeat.",
     cards: [
       { icon: "🫀", title: "Adaptive by design", desc: "Tempo, texture and harmony shift in real time as your heart rate moves." },
       { icon: "🎧", title: "Binaural, generated live", desc: "Every note is synthesized on your device in the moment — not a looped recording." },
@@ -115,7 +115,7 @@ export default {
     items: [
       {
         q: "Do I need a smartwatch or heart-rate monitor?",
-        a: "Yes — PulseWaves is built around live heart-rate input. Connect through Android Health Connect (most Wear OS watches, Fitbit and Google Fit sources), or pair a Bluetooth heart-rate monitor or chest strap directly.",
+        a: "No. PulseWaves plays a full live session on its own, from a steady resting-heart-rate baseline. Connect through Android Health Connect (most Wear OS watches, Fitbit and Google Fit sources) or pair a Bluetooth heart-rate monitor directly, and it switches to your real, live pulse — the best experience, but never required.",
       },
       {
         q: "Which wearables and health apps are supported?",
@@ -138,8 +138,8 @@ export default {
         a: "Free covers Focus and Relax with 4 instruments and 25-minute sessions. Pro ($1.99/mo) removes the session limit, adds Sleep and Power Nap, and drops ads from Pomodoro. Premium+ ($4.99/mo) unlocks every mode, all 10 instruments, all 4 visualizers, and direct Bluetooth connection.",
       },
       {
-        q: "Can I use PulseWaves without connecting a wearable?",
-        a: "The app is designed around a live heart-rate connection — that's what makes the music adaptive rather than a fixed playlist. Without a connected source, adaptive features are limited.",
+        q: "What changes when I connect a wearable?",
+        a: "Without one, PulseWaves plays from a steady baseline pulse — every mode still works. Connect a wearable and tempo, texture and the visualizer shift live with your real heartbeat, which is what AutoBiosonic mode is built to react to.",
       },
       {
         q: "Can I cancel anytime?",
