@@ -51,10 +51,9 @@ export default {
     eyebrow: "In der App",
     title: "Ein genauerer Blick",
     captions: [
-      "Der Live-Player — wähle Modus, Instrument und visuellen Stil, dann übernimmt dein Puls.",
-      "Der Biosonic-Visualizer verwandelt deinen Herzschlag in atmende, pulsierende Geometrie.",
-      "Die Tarife sind vom ersten Bildschirm an transparent — sieh genau, was enthalten ist, bevor du wählst.",
-      "Gesperrte Modi lassen sich per kurzer Werbung oder Abo freischalten — deine Entscheidung, jedes Mal.",
+      "Fokus-Modus, live — ein echter Herzschlag zeichnet die Sinuswelle in Echtzeit.",
+      "Entspannungs-Modus — dieselbe Welle, ein langsamerer, breiterer Puls. Der Unterschied ist zu sehen, noch bevor du auf Play drückst.",
+      "AutoBiosonic, verbunden mit einem echten Herzfrequenzmesser bei 68 BPM — die Welle folgt jedem Schlag.",
     ],
   },
   pricing: {

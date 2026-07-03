@@ -55,10 +55,9 @@ export default {
     eyebrow: "Inside the app",
     title: "A closer look",
     captions: [
-      "The live player — pick a mode, an instrument and a visual style, then let your pulse take over.",
-      "The Biosonic visualizer turns your heartbeat into breathing, pulsing geometry.",
-      "Plans are transparent from the first screen — see exactly what's included before you choose.",
-      "Locked modes unlock with a short ad or a subscription — your call, every time.",
+      "Focus mode, live — a real heartbeat drawing the sine wave in real time.",
+      "Relax mode — the same waveform, a slower, wider pulse. You can see the difference before you even hit play.",
+      "AutoBiosonic, connected to a real heart-rate monitor at 68 BPM — the wave follows every beat.",
     ],
   },
   pricing: {

@@ -51,10 +51,9 @@ export default {
     eyebrow: "Dans l'application",
     title: "Un aperçu plus détaillé",
     captions: [
-      "Le lecteur en direct — choisis un mode, un instrument et un style visuel, puis laisse ton pouls faire le reste.",
-      "Le visualiseur Biosonic transforme ton battement en géométrie qui respire et pulse.",
-      "Les forfaits sont transparents dès le premier écran — vois exactement ce qui est inclus avant de choisir.",
-      "Les modes verrouillés se débloquent avec une courte publicité ou un abonnement — à toi de choisir, à chaque fois.",
+      "Mode Focus, en direct — un vrai battement de cœur qui dessine l'onde sinusoïdale en temps réel.",
+      "Mode Relax — la même onde, un pouls plus lent et plus ample. La différence se voit avant même d'appuyer sur play.",
+      "AutoBiosonic, connecté à un cardiofréquencemètre réel à 68 BPM — l'onde suit chaque battement.",
     ],
   },
   pricing: {

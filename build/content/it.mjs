@@ -51,10 +51,9 @@ export default {
     eyebrow: "Dentro l'app",
     title: "Uno sguardo più da vicino",
     captions: [
-      "Il player dal vivo — scegli modalità, strumento e stile visivo, poi lascia che sia il battito a guidarti.",
-      "Il visualizzatore Biosonico trasforma il tuo battito in geometria che respira e pulsa.",
-      "I piani sono trasparenti fin dalla prima schermata — vedi esattamente cosa include ciascuno prima di scegliere.",
-      "Le modalità bloccate si sbloccano con una breve pubblicità o un abbonamento — decidi tu, ogni volta.",
+      "Modalità Focus, dal vivo — un battito reale che disegna l'onda sinusoidale in tempo reale.",
+      "Modalità Relax — la stessa onda, un battito più lento e più ampio. Si nota la differenza ancora prima di premere play.",
+      "AutoBiosonic, connesso a un cardiofrequenzimetro reale a 68 BPM — l'onda segue ogni battito.",
     ],
   },
   pricing: {

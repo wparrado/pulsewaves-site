@@ -59,7 +59,7 @@ export function renderPage(data) {
   const canonical = urlFor(data.path);
   const badgeSrc = `${data.path ? "../" : ""}assets/badges/${data.lang}.png`;
   const assetPrefix = data.path ? "../" : "";
-  const shotFiles = ["shot1.png", "shot2.png", "shot3.png", "shot4.png"];
+  const shotFiles = ["shot1.png", "shot2.png", "shot3.png"];
 
   return `<!doctype html>
 <html lang="${data.lang}" dir="${data.dir}">
@@ -181,7 +181,7 @@ ${jsonLd(data)}
     ${shotFiles
       .map(
         (f, i) => `<figure class="shot-card">
-      <img src="${assetPrefix}assets/${f}" alt="${esc(data.shots.captions[i])}" width="1080" height="2400" loading="lazy">
+      <img src="${assetPrefix}assets/${f}" alt="${esc(data.shots.captions[i])}" width="1080" height="2206" loading="lazy">
       <figcaption>${esc(data.shots.captions[i])}</figcaption>
     </figure>`
       )

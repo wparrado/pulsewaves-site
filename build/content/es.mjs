@@ -51,10 +51,9 @@ export default {
     eyebrow: "Dentro de la app",
     title: "Una mirada más cerca",
     captions: [
-      "El reproductor en vivo — elegí modo, instrumento y estilo visual, y dejá que tu pulso haga el resto.",
-      "El visualizador Biosónico convierte tu latido en geometría que respira y pulsa.",
-      "Los planes son transparentes desde la primera pantalla — mirá exactamente qué incluye cada uno antes de elegir.",
-      "Los modos bloqueados se desbloquean con un anuncio corto o una suscripción — vos decidís, cada vez.",
+      "Modo Focus, en vivo — un latido real dibujando la onda sinusoidal en tiempo real.",
+      "Modo Relax — la misma onda, un pulso más lento y amplio. Se nota la diferencia antes incluso de darle play.",
+      "AutoBiosonic, conectado a un pulsómetro real a 68 BPM — la onda sigue cada latido.",
     ],
   },
   pricing: {
