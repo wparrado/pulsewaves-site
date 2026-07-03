@@ -1,1 +1,3 @@
-document.getElementById("year").textContent = String(new Date().getFullYear());
+document.getElementById("lang-switch").addEventListener("change", function (e) {
+  window.location.href = e.target.value;
+});

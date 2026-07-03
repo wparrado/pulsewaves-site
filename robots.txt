@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wparrado.github.io/pulsewaves-site/sitemap.xml
